@@ -1,0 +1,52 @@
+{
+  "name": "shop",
+  "tables": {
+    "customers": {
+      "name": "customers",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "city",
+          "type": "STRING",
+          "nullable": false
+        }
+      ],
+      "rows": [
+        {
+          "city": "Cairo",
+          "id": 1,
+          "name": "Alice"
+        },
+        {
+          "city": "Cairo",
+          "id": 2,
+          "name": "Alice"
+        },
+        {
+          "city": "Cairo",
+          "id": 3,
+          "name": "Alice"
+        },
+        {
+          "city": "Cairo",
+          "id": 4,
+          "name": "Alice"
+        },
+        {
+          "city": "Luxor",
+          "id": 8,
+          "name": "Diana"
+        }
+      ]
+    }
+  }
+}

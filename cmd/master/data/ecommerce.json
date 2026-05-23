@@ -1,0 +1,449 @@
+{
+  "name": "ecommerce",
+  "tables": {
+    "customers": {
+      "name": "customers",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "email",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "phone",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "city",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "joined_at",
+          "type": "STRING",
+          "nullable": false
+        }
+      ],
+      "rows": [
+        {
+          "city": "Cairo",
+          "email": "alice@example.com",
+          "id": 1,
+          "joined_at": "2023-01-15",
+          "name": "Alice Ahmed",
+          "phone": "01000000001"
+        },
+        {
+          "city": "Alexandria",
+          "email": "bob@example.com",
+          "id": 2,
+          "joined_at": "2023-02-20",
+          "name": "Bob Youssef",
+          "phone": "01000000002"
+        },
+        {
+          "city": "Cairo",
+          "email": "charlie@example.com",
+          "id": 3,
+          "joined_at": "2023-03-10",
+          "name": "Charlie Mansour",
+          "phone": "01000000003"
+        },
+        {
+          "city": "Assiut",
+          "email": "dina@example.com",
+          "id": 4,
+          "joined_at": "2023-04-05",
+          "name": "Dina Karim",
+          "phone": "01000000004"
+        },
+        {
+          "city": "Luxor",
+          "email": "eman@example.com",
+          "id": 5,
+          "joined_at": "2023-05-12",
+          "name": "Eman Saeed",
+          "phone": "01000000005"
+        },
+        {
+          "city": "Cairo",
+          "email": "fady@example.com",
+          "id": 6,
+          "joined_at": "2023-06-01",
+          "name": "Fady Nour",
+          "phone": "01000000006"
+        },
+        {
+          "city": "Alexandria",
+          "email": "ghada@example.com",
+          "id": 7,
+          "joined_at": "2023-07-18",
+          "name": "Ghada Hassan",
+          "phone": "01000000007"
+        },
+        {
+          "city": "Assiut",
+          "email": "hany@example.com",
+          "id": 8,
+          "joined_at": "2023-08-22",
+          "name": "Hany Gamal",
+          "phone": "01000000008"
+        },
+        {
+          "city": "Luxor",
+          "email": "ibrahim@example.com",
+          "id": 9,
+          "joined_at": "2023-09-14",
+          "name": "Ibrahim Zaki",
+          "phone": "01000000009"
+        },
+        {
+          "city": "Cairo",
+          "email": "mona@example.com",
+          "id": 10,
+          "joined_at": "2023-10-30",
+          "name": "Mona Sharif",
+          "phone": "01000000010"
+        }
+      ]
+    },
+    "order_items": {
+      "name": "order_items",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "order_id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "product_id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "quantity",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "unit_price",
+          "type": "FLOAT",
+          "nullable": false
+        }
+      ],
+      "rows": [
+        {
+          "id": 1,
+          "order_id": 1,
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price": 25000
+        },
+        {
+          "id": 2,
+          "order_id": 1,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price": 1200
+        },
+        {
+          "id": 3,
+          "order_id": 1,
+          "product_id": 9,
+          "quantity": 6,
+          "unit_price": 50
+        },
+        {
+          "id": 4,
+          "order_id": 2,
+          "product_id": 2,
+          "quantity": 1,
+          "unit_price": 12000
+        },
+        {
+          "id": 5,
+          "order_id": 2,
+          "product_id": 3,
+          "quantity": 1,
+          "unit_price": 1500
+        },
+        {
+          "id": 6,
+          "order_id": 3,
+          "product_id": 7,
+          "quantity": 1,
+          "unit_price": 3500
+        },
+        {
+          "id": 7,
+          "order_id": 3,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price": 600
+        },
+        {
+          "id": 8,
+          "order_id": 4,
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price": 300
+        },
+        {
+          "id": 9,
+          "order_id": 5,
+          "product_id": 7,
+          "quantity": 1,
+          "unit_price": 3500
+        },
+        {
+          "id": 10,
+          "order_id": 5,
+          "product_id": 9,
+          "quantity": 4,
+          "unit_price": 50
+        },
+        {
+          "id": 11,
+          "order_id": 6,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price": 1200
+        },
+        {
+          "id": 12,
+          "order_id": 7,
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price": 25000
+        },
+        {
+          "id": 13,
+          "order_id": 7,
+          "product_id": 5,
+          "quantity": 4,
+          "unit_price": 800
+        },
+        {
+          "id": 14,
+          "order_id": 8,
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price": 25000
+        },
+        {
+          "id": 15,
+          "order_id": 8,
+          "product_id": 10,
+          "quantity": 1,
+          "unit_price": 1200
+        }
+      ]
+    },
+    "orders": {
+      "name": "orders",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "customer_id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "total",
+          "type": "FLOAT",
+          "nullable": false
+        },
+        {
+          "name": "status",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "created_at",
+          "type": "STRING",
+          "nullable": false
+        }
+      ],
+      "rows": [
+        {
+          "created_at": "2024-01-10",
+          "customer_id": 1,
+          "id": 1,
+          "status": "delivered",
+          "total": 26500
+        },
+        {
+          "created_at": "2024-01-15",
+          "customer_id": 2,
+          "id": 2,
+          "status": "delivered",
+          "total": 13500
+        },
+        {
+          "created_at": "2024-02-01",
+          "customer_id": 1,
+          "id": 3,
+          "status": "shipped",
+          "total": 4100
+        },
+        {
+          "created_at": "2024-02-10",
+          "customer_id": 3,
+          "id": 4,
+          "status": "pending",
+          "total": 300
+        },
+        {
+          "created_at": "2024-02-20",
+          "customer_id": 5,
+          "id": 5,
+          "status": "delivered",
+          "total": 3700
+        },
+        {
+          "created_at": "2024-03-05",
+          "customer_id": 4,
+          "id": 6,
+          "status": "shipped",
+          "total": 1200
+        },
+        {
+          "created_at": "2024-03-12",
+          "customer_id": 7,
+          "id": 7,
+          "status": "pending",
+          "total": 8200
+        },
+        {
+          "created_at": "2024-03-18",
+          "customer_id": 6,
+          "id": 8,
+          "status": "delivered",
+          "total": 26500
+        }
+      ]
+    },
+    "products": {
+      "name": "products",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "category",
+          "type": "STRING",
+          "nullable": false
+        },
+        {
+          "name": "price",
+          "type": "FLOAT",
+          "nullable": false
+        },
+        {
+          "name": "stock",
+          "type": "INT",
+          "nullable": false
+        }
+      ],
+      "rows": [
+        {
+          "category": "Electronics",
+          "id": 1,
+          "name": "Laptop",
+          "price": 25000,
+          "stock": 50
+        },
+        {
+          "category": "Electronics",
+          "id": 2,
+          "name": "Smartphone",
+          "price": 12000,
+          "stock": 100
+        },
+        {
+          "category": "Electronics",
+          "id": 3,
+          "name": "Headphones",
+          "price": 1500,
+          "stock": 200
+        },
+        {
+          "category": "Clothing",
+          "id": 4,
+          "name": "T-Shirt",
+          "price": 300,
+          "stock": 500
+        },
+        {
+          "category": "Clothing",
+          "id": 5,
+          "name": "Jeans",
+          "price": 800,
+          "stock": 300
+        },
+        {
+          "category": "Footwear",
+          "id": 6,
+          "name": "Sneakers",
+          "price": 2000,
+          "stock": 150
+        },
+        {
+          "category": "Home",
+          "id": 7,
+          "name": "Coffee Maker",
+          "price": 3500,
+          "stock": 80
+        },
+        {
+          "category": "Home",
+          "id": 8,
+          "name": "Desk Lamp",
+          "price": 600,
+          "stock": 120
+        },
+        {
+          "category": "Stationery",
+          "id": 9,
+          "name": "Notebook",
+          "price": 50,
+          "stock": 1000
+        },
+        {
+          "category": "Accessories",
+          "id": 10,
+          "name": "Backpack",
+          "price": 1200,
+          "stock": 90
+        }
+      ]
+    }
+  }
+}
